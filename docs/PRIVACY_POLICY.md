@@ -2,7 +2,7 @@
 
 # PocketLedger Privacy Policy
 
-_Effective 15 November 2026_
+_Effective 6 December 2026_
 
 This is the same text the app shows under Settings → About.
 
@@ -12,7 +12,7 @@ PocketLedger is an offline expense tracker published by Bharavi Vaghjiyani. It d
 
 ## What the app stores
 
-The transactions, categories and budgets you enter, and your settings (such as language, theme and currency), are stored only in the app's private storage on your device.
+The transactions, categories, budgets and notes you enter, and your settings (such as language, theme and currency), are stored only in the app's private storage on your device.
 
 ## No internet access
 
